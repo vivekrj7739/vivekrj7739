@@ -1,16 +1,51 @@
-## Hi there 👋
 
-<!--
-**vivekrj7739/vivekrj7739** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+# 👋 Hi, I'm Vivek Raj
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 Web Developer | Frontend Developer | Student
+
+<img src="hero.svg?v=1" width="100%" alt="Vivek Raj Animated Hero"/>
+
+📍 Nalanda, Bihar, India
+
+</div>
+
+---
+
+## 🚀 About Me
+
+- 🎓 Student & Aspiring Developer
+- 💻 Interested in Web Development
+- 📊 Learning Data Cleaning and Microsoft Excel
+- 🌱 Always learning new skills
+
+## 🛠️ Tech Stack
+
+- HTML
+- CSS
+- JavaScript
+- Python
+- C / C++
+- Microsoft Excel
+- Git & GitHub
+
+## 🎯 My Interests
+
+- 🎮 Gaming
+- 💻 Coding
+- 🎵 Music
+- 📚 Learning new skills
+- 🎬 Video Editing
+
+## 📫 Connect With Me
+
+- GitHub: [@vivekrj7739](https://github.com/vivekrj7739)
+
+---
+
+<div align="center">
+
+**✨ Code • Create • Innovate ✨**
+
+</div>
