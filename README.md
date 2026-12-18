@@ -1,11 +1,10 @@
-
 <div align="center">
 
 # 👋 Hi, I'm Vivek Raj
 
-### 💻 Web Developer | Frontend Developer | Student
+**Web Developer • Frontend Developer • Student / Aspiring Developer**
 
-<img src="hero.svg?v=1" width="100%" alt="Vivek Raj Animated Hero"/>
+<img src="hero.svg?v=2" width="100%" alt="Vivek Raj animated cyberpunk profile hero" />
 
 📍 Nalanda, Bihar, India
 
@@ -13,32 +12,30 @@
 
 ---
 
-## 🚀 About Me
+## ✨ About Me
 
-- 🎓 Student & Aspiring Developer
-- 💻 Interested in Web Development
-- 📊 Learning Data Cleaning and Microsoft Excel
-- 🌱 Always learning new skills
+<img src="about-life.svg?v=1" width="100%" alt="About Vivek Raj and hobbies" />
 
-## 🛠️ Tech Stack
+I'm a student and aspiring developer interested in building for the web, working with data, and continuously learning new skills.
 
-- HTML
-- CSS
-- JavaScript
-- Python
-- C / C++
-- Microsoft Excel
-- Git & GitHub
+## 🧰 Skills & Tools
 
-## 🎯 My Interests
+<img src="skills.svg?v=1" width="100%" alt="My technology stack" />
 
-- 🎮 Gaming
-- 💻 Coding
-- 🎵 Music
-- 📚 Learning new skills
-- 🎬 Video Editing
+- **Web:** HTML, CSS, JavaScript
+- **Programming:** Python, C / C++
+- **Data:** Microsoft Excel, data cleaning, data entry
+- **Tools:** Git & GitHub
 
-## 📫 Connect With Me
+## 🚀 Projects
+
+<img src="projects.svg?v=1" width="100%" alt="Project showcase placeholders" />
+
+> Replace the three project placeholders in `projects.svg` with real projects and add their repository links here. No projects or achievements are claimed until you add them.
+
+## ⚡ Currently Learning & Contact
+
+<img src="now-contact.svg?v=1" width="100%" alt="Current focus and contact" />
 
 - GitHub: [@vivekrj7739](https://github.com/vivekrj7739)
 
@@ -46,6 +43,6 @@
 
 <div align="center">
 
-**✨ Code • Create • Innovate ✨**
+**CODE • CREATE • INNOVATE**
 
 </div>
